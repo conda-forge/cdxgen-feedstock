@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "12.9.3"
+  version: "12.9.4"
   # Keep in sync with cdxgen's optionalDependencies.
   atom_parsetools_version: "1.3.0"
 
@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/@cyclonedx/cdxgen/-/cdxgen-${{ version }}.tgz
-  sha256: df99a3075f398a0e5ca585f0731b69908ab0c1842e9bdf501183d88a077cb004
+  sha256: fc5c1d78b77a8f10b24c33c392a0dad7205f13605a39ca5d68376a97189b31a2
 
 build:
   number: 0
